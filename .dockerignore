@@ -1,0 +1,7 @@
+.git
+.railway
+writable/cache/throttler_*
+writable/session/ci_session*
+writable/debugbar/*.json
+writable/logs/*.log
+writable/wishes.db
